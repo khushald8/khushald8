@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Khushal Dudhagara 👋
 
-<!--
-**khushald8/khushald8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electronics and Communication Engineering student based in India, specializing in **Embedded Systems**, **Firmware Development**, and **Circuit Simulation**. I focus on writing highly optimized code for microcontrollers and verifying hardware behaviors through thorough simulation.
 
-Here are some ideas to get you started:
+## 🛠️ Core Technical Arsenal
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Embedded C, C++
+- **Microcontrollers & Arch:** 8051, ARM Cortex-M, Arduino
+- **Simulation & Hardware IDEs:** Keil µVision, LTspice, Arduino IDE
+- **Core Interests:** Firmware Engineering, VLSI & Semiconductor Technologies, Circuit Design
+
+## 🔬 Current & Recent Projects
+
+### 🤖 Custom Robotic Desk Assistant
+- **Description:** Developing a smart, responsive desktop fixture utilizing sensory feedback loops.
+- **Tech Stack:** Arduino/C++, Ultrasonic Sensors, LDR, Servo Control, Optoelectronics.
+- **Key Feature:** Implemented custom feedback logic to adjust hardware behavior dynamically based on environment conditions.
+
+### 📟 Register-Level Microcontroller Architecture Repos
+- **Description:** A dedicated codebase mapping custom functional firmware scripts directly via registers.
+- **Tech Stack:** Embedded C, Keil µVision, 8051 Architecture.
+- **Focus:** Optimizing interrupt routines, internal timer configurations, and memory mapping.
+
+---
+
+## 📬 Connect with Me
+
+- **LinkedIn:** https://www.linkedin.com/in/khushal-dudhagara-13b34340b/
+- **Email:** khushdudhagara@gmail.com
